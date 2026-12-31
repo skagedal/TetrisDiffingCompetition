@@ -3,70 +3,70 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 50;
+	objectVersion = 51;
 	objects = {
 
 /* Begin PBXBuildFile section */
-		0B28AF4E12913AC5EEBAF7499182DF0B /* AbstractDiffCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2125EC56060050F5FC11F116E8576449 /* AbstractDiffCalculator.swift */; };
-		0EBEB5F2BA07691EE34A8D76716F81FB /* Differentiable.swift in Sources */ = {isa = PBXBuildFile; fileRef = B665BDF35D99BC94BFEE72887C09E2A6 /* Differentiable.swift */; };
-		12EBD748B4E2669B6B362A0B7A6E262A /* Differ-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = EAE6D506C97EF0EF3D3EB280CD0C7C58 /* Differ-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		168661C2DCB87555BB6B072C661CCDE3 /* Pods-TetrisDiffingCompetition-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = B6659A5837475AF4BAE645F02A33CBCC /* Pods-TetrisDiffingCompetition-dummy.m */; };
-		1AD3936463A87AD6F653F9CC8EEA0CB2 /* Patch+Sort.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF0C4515BA77E045BABE55301B1EC3AE /* Patch+Sort.swift */; };
-		1ADD9D0AD5F0657B7809864B756BC155 /* SectionedValues.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AF5AA384975A1A0AFDA161936312DE6 /* SectionedValues.swift */; };
-		1E22FB4326C898BB58C33850A764C83E /* NestedBatchUpdate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8455B459D07E14EE0C45566C2F6C78BD /* NestedBatchUpdate.swift */; };
-		23DCAA16FE5D3E1027A53B7AB64C56AB /* NestedExtendedDiff.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8C91D217F93080DDBD58A65AE9A86E7 /* NestedExtendedDiff.swift */; };
-		24F0C132776E7533DFE4B2798108BD4E /* Diff.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E3C158F34E96AFD9FC3E86EE1D7EF25 /* Diff.swift */; };
-		2A8E2EB9A3F304E4A14ED55D7D8566C8 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 436BAA54A31999B53B3CC7115C55FE50 /* Foundation.framework */; };
-		2B70BB22326B62FE2AA9CE70C1D5C86C /* LinkedList.swift in Sources */ = {isa = PBXBuildFile; fileRef = A950411358E83899ABD663BCFBE7B32C /* LinkedList.swift */; };
-		3DA110531124A92F30C27D6143B86A3C /* ExtendedDiff.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE7FA4C24DDDA611D5348758929D8D44 /* ExtendedDiff.swift */; };
-		415F1768D4A09AA845C70E29B03D7818 /* DifferenceKit-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 228E4BCDBF3744055B46C67CFC481F03 /* DifferenceKit-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		4452A4C261337D00D753E7E3A12B8506 /* Dwifft+AppKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32D107F213C410523E9EB06CDCA75BC3 /* Dwifft+AppKit.swift */; };
-		48B7B7103575D409797B196B6BC8B98B /* ExtendedPatch+Apply.swift in Sources */ = {isa = PBXBuildFile; fileRef = D00E083A49B37E990582D9C639EBEB1B /* ExtendedPatch+Apply.swift */; };
-		4BD0E14873B97BED808F4E8470E09612 /* ContentEquatable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F5A079A03662392C97A431AA138E35B /* ContentEquatable.swift */; };
-		5487980467298C4685ADC15A3E50FC25 /* Diff+UIKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0C052853CA6CA003BE703636EC8D3EE /* Diff+UIKit.swift */; };
-		5C33744E1171856F1CBB28D3AA370876 /* Changeset.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A3520C56D702FA28E707497CA8E4E6D /* Changeset.swift */; };
-		6337B1CB8E70BB3DFCCF28094BE767E0 /* Algorithm.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21CED73B2BE29D300F98AC595323AB8C /* Algorithm.swift */; };
-		656EDDF326CD8D6ED3535ACD7BCB30EF /* DifferentiableSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 828D169E859DF096C2B8A0A13E5C8416 /* DifferentiableSection.swift */; };
-		69E49A01811CF8FA1FE92981ABB9067F /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 436BAA54A31999B53B3CC7115C55FE50 /* Foundation.framework */; };
-		70B0E7E2FCECA1C5EF0A25AE5EDC929F /* BatchUpdate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4DF3A8001C346FEBC72C0B3249254D42 /* BatchUpdate.swift */; };
-		7D98B888ACA1822CD885AE930EB9F1DA /* Dwifft-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = A6E88A541BE9CA10A4F108C959E3E390 /* Dwifft-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		86EDDBD1F15C07F859FE981A2A30DD53 /* GenericPatch.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AE429FE9D6408A30E7A2B426087351F /* GenericPatch.swift */; };
-		894969C74BE3934962FF7FCBBC0BF161 /* Dwifft.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84E3B7EDF8088C587F6AE8C216BE7226 /* Dwifft.swift */; };
-		8D001D646C7CAE0EA11FDEE3239FC2BB /* UIKitExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = D725BC2F7B049A49959162F6262F0A35 /* UIKitExtension.swift */; };
-		8F958A757695F959363483AF5B109D64 /* Dwifft+UIKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98397C5725850CBB22416115D138C6F4 /* Dwifft+UIKit.swift */; };
-		95B5FE8AA04C0179D6D6AE03100A10DC /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 436BAA54A31999B53B3CC7115C55FE50 /* Foundation.framework */; };
-		99AA0EDF7B04174FE57B2263E0709E37 /* Differ-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 9EA66BD96168F62D09CE0606339DA7B8 /* Differ-dummy.m */; };
-		9F3E29FC5D59978FA42304273D4BBC7C /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 436BAA54A31999B53B3CC7115C55FE50 /* Foundation.framework */; };
-		A1A132C1320EC7A62BC5F323E1BC4D9F /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 312B988EF117AE4DE76A268D970131FE /* UIKit.framework */; };
-		A5188667949D35E0BCB83110C8DF2578 /* DifferenceKit-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = AE1D5C014EFE03671579DF8F0BBBBBC8 /* DifferenceKit-dummy.m */; };
-		AF995689696F641F6A6D86B78E02A51C /* Pods-TetrisDiffingCompetition-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 33C843FA4B4CD67C542B25131DAD65D4 /* Pods-TetrisDiffingCompetition-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		B3BDD30C1D2D6C9E12FB34B760AF50FC /* Patch+Apply.swift in Sources */ = {isa = PBXBuildFile; fileRef = 831FF21B89610B1F6A9BE6FDC1986ADA /* Patch+Apply.swift */; };
-		B8F094023409FABD658A5A3A3808003D /* ArraySection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F9E1ABFBB092E059FD24C6886FDC369 /* ArraySection.swift */; };
-		CBB37D4AF0C240A9E18F82164AAF32E6 /* ElementPath.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8B9910267BE17C1A07B0B952157BAFD /* ElementPath.swift */; };
-		D24D7A1D5A53E3A27DBD7A2A7DECC2AE /* NestedDiff.swift in Sources */ = {isa = PBXBuildFile; fileRef = A66D85F3A556A570B442DCEFF2668B7E /* NestedDiff.swift */; };
-		DF3B83C81214CC3290255C922E55DDF1 /* Dwifft-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = F0A9BB6E89A0FB49AFFE18ED233FBDDF /* Dwifft-dummy.m */; };
-		E2B8418CE532EC58CFA6A54716C581DD /* ExtendedPatch.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DF429CF740882ACEDDD9C155C75F417 /* ExtendedPatch.swift */; };
-		EFF8ED84DE4A35DCE50F5790FABC65C2 /* StagedChangeset.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F01C7F7F0652F5E597BD5090F82FE97 /* StagedChangeset.swift */; };
-		F5B677C3748ABF1722F54D1C0A5FFE3F /* Patch.swift in Sources */ = {isa = PBXBuildFile; fileRef = 224FF600B1CC80710EDBCF8B9A5FD21A /* Patch.swift */; };
-		F708697A52F360A7EE31AF32FEAE59C4 /* AnyDifferentiable.swift in Sources */ = {isa = PBXBuildFile; fileRef = F64C114CBC147C6C8CD9AD971CD2623A /* AnyDifferentiable.swift */; };
+		04091C27E18CD17C1C8F27BE2C453BF3 /* DifferentiableSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD1328B28C0E3FE9B680A94E227D3E4B /* DifferentiableSection.swift */; };
+		0853477600204B25A81A201E610A8A63 /* Patch.swift in Sources */ = {isa = PBXBuildFile; fileRef = A722D76B0130FBABBD03560E102BDD6D /* Patch.swift */; };
+		0AB40297B468206A4BD08A45D3AC51FA /* AnyDifferentiable.swift in Sources */ = {isa = PBXBuildFile; fileRef = EABF328E3F50C91BD7CEE1657BC88F6C /* AnyDifferentiable.swift */; };
+		124B80095120BE6602E0E2F1784C9B20 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5D0629B8BF330FF9DE71ABB83307CFC1 /* Foundation.framework */; };
+		142336630217B0813CA3308D6485417E /* SectionedValues.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02C162B8BB321DE97498FD28B250C526 /* SectionedValues.swift */; };
+		15F6CC6CFCF136253074180698D40E60 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5D0629B8BF330FF9DE71ABB83307CFC1 /* Foundation.framework */; };
+		2491206FA6B1D847D61244366869F57A /* Diff.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5AF27855AD258B78FA18D33F05DE638 /* Diff.swift */; };
+		32D31E0684B9382ACC8D14D18BAF38D4 /* Diff+UIKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9834538E440F4E93E599187F5642B918 /* Diff+UIKit.swift */; };
+		35A8504EC24A5FED420FFB1B8F0F027A /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D81617CAA1204D998E4C0C7E1B3DA8BF /* UIKit.framework */; };
+		37B24BC5BF33226554CD15741B4AD523 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5D0629B8BF330FF9DE71ABB83307CFC1 /* Foundation.framework */; };
+		3CA953289153B9FFA568DCA3EF3D2A16 /* NestedBatchUpdate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C63A8C78DF1E7B69B4B6432261D1B374 /* NestedBatchUpdate.swift */; };
+		41AEE5B29AFCAC6DBC4A95ED3D95D5F4 /* Differentiable.swift in Sources */ = {isa = PBXBuildFile; fileRef = B304148E605CB20CFFA2A80FD5A1C174 /* Differentiable.swift */; };
+		46B1A18EE45DA6580C5CB12B2DB97D06 /* Dwifft-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = B6113118B95F0B56811225621DBB4A2A /* Dwifft-dummy.m */; };
+		488C9EF8A65EEEFF084DBD9D67B986E2 /* BatchUpdate.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4657E7E6C3DCCFDCEC8892858AEDC9C /* BatchUpdate.swift */; };
+		4DC8B4CB27B920D39BBD2A8A3144C5BC /* StagedChangeset.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73013EF9ABC8916B5432F170C326CC50 /* StagedChangeset.swift */; };
+		5623E84E9F726BC98BE4FA811D6D7657 /* Differ-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 78995DC8760007D579E56ACDABEADCC2 /* Differ-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		594A5D39D15B1E8EF534B341B930534C /* GenericPatch.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6552FE97A9B2779A3F5F45E73F9699B1 /* GenericPatch.swift */; };
+		6ABBE9D79283A45DF1808F1F0CA9230C /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5D0629B8BF330FF9DE71ABB83307CFC1 /* Foundation.framework */; };
+		6C5DEFB7FB5BE4854D264EEC19B35FEA /* NestedExtendedDiff.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4ED24F4374BB25D468F28E1DAE0C882 /* NestedExtendedDiff.swift */; };
+		72285AFB21347EF18C1BD52045EB5771 /* AbstractDiffCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDAA3BBE797204CE8185F46460A91AA6 /* AbstractDiffCalculator.swift */; };
+		749E97B55C9F6A9E3626E501F673D7F5 /* ExtendedDiff.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BBF0701F8C935FC07C5B43D6CF4B904 /* ExtendedDiff.swift */; };
+		78D0855BB669D75270593A6B9CEDF07B /* Patch+Apply.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43177AB8E391C12E8A760A2047C178A4 /* Patch+Apply.swift */; };
+		7CA45AC57332945489DE25BC09B7D0CE /* LinkedList.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB10BBF5E77AF8C5D66D79FB0D0FD948 /* LinkedList.swift */; };
+		813A3B5FDFB436784AD9D207C1489F91 /* Dwifft-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 77C36FDE1C216E33F8E63C601980890F /* Dwifft-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		8766DC6FA9CE6208C743F4D71D521253 /* ExtendedPatch+Apply.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5385A855A17D93C641BCD1445CD67B1 /* ExtendedPatch+Apply.swift */; };
+		89513286BB6A157025F4FE7B1D9CB9E9 /* Dwifft.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E60752A496B5E62D783531289E4422F /* Dwifft.swift */; };
+		898820F9065A75BDE0A811AB1DD03C25 /* Patch+Sort.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC3EA2A293AC848CDC99EB022824D0D4 /* Patch+Sort.swift */; };
+		8DA049920C347ECC072E826C4006E021 /* Changeset.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2531B76B446DB8A184526F59650D859 /* Changeset.swift */; };
+		94B54F89FDF2E293A6ACFC7B428E057B /* NestedDiff.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93AFE0993E6AE63C47A53B1B9857D8A5 /* NestedDiff.swift */; };
+		9DB9E18DE8B1E43E83E4D186DD8E09E2 /* ContentEquatable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 828F14E51A848041765765E2B52F38B9 /* ContentEquatable.swift */; };
+		A47D079114872FDF390C4A963C4C4E18 /* Pods-TetrisDiffingCompetition-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 33C843FA4B4CD67C542B25131DAD65D4 /* Pods-TetrisDiffingCompetition-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		A5D57A94F2F8B1FA17C65F9928B61440 /* ArraySection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 868EFC1DA7433ED1C1A59581F74329A4 /* ArraySection.swift */; };
+		B15E1C518C6F306FF4C4DB00D01B6458 /* Pods-TetrisDiffingCompetition-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = B6659A5837475AF4BAE645F02A33CBCC /* Pods-TetrisDiffingCompetition-dummy.m */; };
+		B1C7C0469EF574000ABC382E90725916 /* DifferenceKit-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 1A31D3F76B4332BA34DA63BA1B8EAE84 /* DifferenceKit-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		C7235B1C84BAB35F7E90F0E159A7A252 /* Algorithm.swift in Sources */ = {isa = PBXBuildFile; fileRef = B129DA93EE579E5DD35D02F6A4279037 /* Algorithm.swift */; };
+		CE128A631F03A2C2F3C9D5A22255E6F2 /* Dwifft+UIKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8D67C0A88FBD16393CCF9C5ACC3B118 /* Dwifft+UIKit.swift */; };
+		D56DEF7BEA441E62C0A9FC2316EE1409 /* Dwifft+AppKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DA4378DF2241A62B1072543345BD7D7 /* Dwifft+AppKit.swift */; };
+		D9DBC3163936579B7A198AA20CCB06A3 /* UIKitExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 512B086F9B33D12AD60FFF7E2846FFDF /* UIKitExtension.swift */; };
+		E5F9B2CD180CF15C774492B89997D00C /* ExtendedPatch.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45F024918B77418CF6322DB322E3E014 /* ExtendedPatch.swift */; };
+		EF40F5CBC670407FC67E2AFB0CD04F19 /* Differ-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = E03F425138CC3BDF25FABBA2471A21E8 /* Differ-dummy.m */; };
+		F3B2BAFF2A5867769DC7939391051ED7 /* ElementPath.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E1F8B8C751FA0ED18A94811F8DDAA12 /* ElementPath.swift */; };
+		F8E033882A4B2C4D2881A1CBFB592F4F /* DifferenceKit-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 343A8DBA25A222B9CC7E336905736BCD /* DifferenceKit-dummy.m */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		53900EE0729D6104C682D60D6FE4E1EB /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 8FC6E51285E4FD828A61BEFD2100CD64;
-			remoteInfo = DifferenceKit;
-		};
-		77933B737EF9B3D6F2944891974A13A4 /* PBXContainerItemProxy */ = {
+		60DB091677C63D12D59BB47742DE9171 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 4255A53C9FC46E2A6605D689307219F6;
 			remoteInfo = Dwifft;
 		};
-		9976D6C743864D67EC38B23A97367A42 /* PBXContainerItemProxy */ = {
+		7C43E6E9687132387FA46B1CA615FED0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8FC6E51285E4FD828A61BEFD2100CD64;
+			remoteInfo = DifferenceKit;
+		};
+		FE50487005169EBC277544A8BB74A2A0 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
@@ -76,102 +76,105 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		02AA91A3DFAF4DE916567405D08F7FFD /* DifferenceKit.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = DifferenceKit.xcconfig; sourceTree = "<group>"; };
-		0DF429CF740882ACEDDD9C155C75F417 /* ExtendedPatch.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ExtendedPatch.swift; path = Sources/Differ/ExtendedPatch.swift; sourceTree = "<group>"; };
-		11D3B179A0EFC7A07824ABDCA7E4445B /* Pods_TetrisDiffingCompetition.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = Pods_TetrisDiffingCompetition.framework; path = "Pods-TetrisDiffingCompetition.framework"; sourceTree = BUILT_PRODUCTS_DIR; };
-		1F5A079A03662392C97A431AA138E35B /* ContentEquatable.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ContentEquatable.swift; path = Sources/ContentEquatable.swift; sourceTree = "<group>"; };
-		2125EC56060050F5FC11F116E8576449 /* AbstractDiffCalculator.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AbstractDiffCalculator.swift; path = Dwifft/AbstractDiffCalculator.swift; sourceTree = "<group>"; };
-		21CED73B2BE29D300F98AC595323AB8C /* Algorithm.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Algorithm.swift; path = Sources/Algorithm.swift; sourceTree = "<group>"; };
-		224FF600B1CC80710EDBCF8B9A5FD21A /* Patch.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Patch.swift; path = Sources/Differ/Patch.swift; sourceTree = "<group>"; };
-		228E4BCDBF3744055B46C67CFC481F03 /* DifferenceKit-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "DifferenceKit-umbrella.h"; sourceTree = "<group>"; };
-		2AF5AA384975A1A0AFDA161936312DE6 /* SectionedValues.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SectionedValues.swift; path = Dwifft/SectionedValues.swift; sourceTree = "<group>"; };
-		2F9E1ABFBB092E059FD24C6886FDC369 /* ArraySection.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ArraySection.swift; path = Sources/ArraySection.swift; sourceTree = "<group>"; };
-		312B988EF117AE4DE76A268D970131FE /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS12.2.sdk/System/Library/Frameworks/UIKit.framework; sourceTree = DEVELOPER_DIR; };
-		32D107F213C410523E9EB06CDCA75BC3 /* Dwifft+AppKit.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Dwifft+AppKit.swift"; path = "Dwifft/Dwifft+AppKit.swift"; sourceTree = "<group>"; };
+		00FFF9395D48EB5F7357C4190BA1868B /* Differ.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = Differ.modulemap; sourceTree = "<group>"; };
+		02C162B8BB321DE97498FD28B250C526 /* SectionedValues.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SectionedValues.swift; path = Dwifft/SectionedValues.swift; sourceTree = "<group>"; };
+		0601E1DC9A132B5C6CD794E72F0B4CCB /* Dwifft.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = Dwifft.modulemap; sourceTree = "<group>"; };
+		0DA4378DF2241A62B1072543345BD7D7 /* Dwifft+AppKit.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Dwifft+AppKit.swift"; path = "Dwifft/Dwifft+AppKit.swift"; sourceTree = "<group>"; };
+		11D3B179A0EFC7A07824ABDCA7E4445B /* Pods-TetrisDiffingCompetition */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-TetrisDiffingCompetition"; path = Pods_TetrisDiffingCompetition.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		1A31D3F76B4332BA34DA63BA1B8EAE84 /* DifferenceKit-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "DifferenceKit-umbrella.h"; sourceTree = "<group>"; };
+		1D819F4891512297835FD883E1349F8D /* DifferenceKit.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = DifferenceKit.debug.xcconfig; sourceTree = "<group>"; };
+		299CBEE661CB902E75EDA79FE912315D /* Differ-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Differ-Info.plist"; sourceTree = "<group>"; };
 		33C843FA4B4CD67C542B25131DAD65D4 /* Pods-TetrisDiffingCompetition-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-TetrisDiffingCompetition-umbrella.h"; sourceTree = "<group>"; };
-		3436D7C5225069490C685D77EB2E7F20 /* Differ.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = Differ.framework; path = Differ.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		3A3520C56D702FA28E707497CA8E4E6D /* Changeset.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Changeset.swift; path = Sources/Changeset.swift; sourceTree = "<group>"; };
-		3C120AC434737CAF533D25C986CB894B /* DifferenceKit-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "DifferenceKit-Info.plist"; sourceTree = "<group>"; };
-		436BAA54A31999B53B3CC7115C55FE50 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS12.2.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
-		4DF3A8001C346FEBC72C0B3249254D42 /* BatchUpdate.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = BatchUpdate.swift; path = Sources/Differ/BatchUpdate.swift; sourceTree = "<group>"; };
-		4E3C158F34E96AFD9FC3E86EE1D7EF25 /* Diff.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Diff.swift; path = Sources/Differ/Diff.swift; sourceTree = "<group>"; };
+		3436D7C5225069490C685D77EB2E7F20 /* Differ */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = Differ; path = Differ.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		343A8DBA25A222B9CC7E336905736BCD /* DifferenceKit-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "DifferenceKit-dummy.m"; sourceTree = "<group>"; };
+		349CD86D5ACB89AF6BAC5EBF7318C863 /* Dwifft.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Dwifft.release.xcconfig; sourceTree = "<group>"; };
+		3E1F8B8C751FA0ED18A94811F8DDAA12 /* ElementPath.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ElementPath.swift; path = Sources/ElementPath.swift; sourceTree = "<group>"; };
+		43177AB8E391C12E8A760A2047C178A4 /* Patch+Apply.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Patch+Apply.swift"; path = "Sources/Differ/Patch+Apply.swift"; sourceTree = "<group>"; };
+		44C53AF3A6DA1A448D7D0DF0E2E8BF2F /* Dwifft.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Dwifft.debug.xcconfig; sourceTree = "<group>"; };
+		45F024918B77418CF6322DB322E3E014 /* ExtendedPatch.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ExtendedPatch.swift; path = Sources/Differ/ExtendedPatch.swift; sourceTree = "<group>"; };
+		512B086F9B33D12AD60FFF7E2846FFDF /* UIKitExtension.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = UIKitExtension.swift; path = Sources/Extensions/UIKitExtension.swift; sourceTree = "<group>"; };
+		548193DDD9998F1D41487DBDDD7DD5EB /* Differ.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Differ.debug.xcconfig; sourceTree = "<group>"; };
 		567939C48161C98F03E854E4969B42CD /* Pods-TetrisDiffingCompetition.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-TetrisDiffingCompetition.release.xcconfig"; sourceTree = "<group>"; };
-		5AE429FE9D6408A30E7A2B426087351F /* GenericPatch.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = GenericPatch.swift; path = Sources/Differ/GenericPatch.swift; sourceTree = "<group>"; };
+		5790758B687A4CBCDE245DC49877AD65 /* DifferenceKit.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = DifferenceKit.release.xcconfig; sourceTree = "<group>"; };
+		57D088A0A9D097D6FEA5011C94304924 /* Differ.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Differ.release.xcconfig; sourceTree = "<group>"; };
 		5B73CF42EDCFD225F528C98148484B93 /* Pods-TetrisDiffingCompetition-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-TetrisDiffingCompetition-acknowledgements.markdown"; sourceTree = "<group>"; };
-		5F3B7EC07024BF0481D69BF2A10CC351 /* Dwifft-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Dwifft-Info.plist"; sourceTree = "<group>"; };
-		73B957CD8D20DAF601A573C5D10B795D /* DifferenceKit-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "DifferenceKit-prefix.pch"; sourceTree = "<group>"; };
-		797B1BBC3E03CD39B8CB79D79BCFF843 /* DifferenceKit.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = DifferenceKit.framework; path = DifferenceKit.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		5D0629B8BF330FF9DE71ABB83307CFC1 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		6552FE97A9B2779A3F5F45E73F9699B1 /* GenericPatch.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = GenericPatch.swift; path = Sources/Differ/GenericPatch.swift; sourceTree = "<group>"; };
+		6E60752A496B5E62D783531289E4422F /* Dwifft.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Dwifft.swift; path = Dwifft/Dwifft.swift; sourceTree = "<group>"; };
+		73013EF9ABC8916B5432F170C326CC50 /* StagedChangeset.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = StagedChangeset.swift; path = Sources/StagedChangeset.swift; sourceTree = "<group>"; };
+		77C36FDE1C216E33F8E63C601980890F /* Dwifft-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Dwifft-umbrella.h"; sourceTree = "<group>"; };
+		78995DC8760007D579E56ACDABEADCC2 /* Differ-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Differ-umbrella.h"; sourceTree = "<group>"; };
+		797B1BBC3E03CD39B8CB79D79BCFF843 /* DifferenceKit */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = DifferenceKit; path = DifferenceKit.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		7A0E38778363E74BE0DF40BC8D5569EC /* Pods-TetrisDiffingCompetition.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-TetrisDiffingCompetition.debug.xcconfig"; sourceTree = "<group>"; };
-		828D169E859DF096C2B8A0A13E5C8416 /* DifferentiableSection.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DifferentiableSection.swift; path = Sources/DifferentiableSection.swift; sourceTree = "<group>"; };
-		831FF21B89610B1F6A9BE6FDC1986ADA /* Patch+Apply.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Patch+Apply.swift"; path = "Sources/Differ/Patch+Apply.swift"; sourceTree = "<group>"; };
-		8455B459D07E14EE0C45566C2F6C78BD /* NestedBatchUpdate.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = NestedBatchUpdate.swift; path = Sources/Differ/NestedBatchUpdate.swift; sourceTree = "<group>"; };
-		8499FC11BB35D86FB9FF19B683F0FB00 /* Differ.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = Differ.modulemap; sourceTree = "<group>"; };
-		84E3B7EDF8088C587F6AE8C216BE7226 /* Dwifft.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Dwifft.swift; path = Dwifft/Dwifft.swift; sourceTree = "<group>"; };
-		89717EC8244B4B58BC7B95BCDDED8643 /* Differ-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Differ-Info.plist"; sourceTree = "<group>"; };
-		9319B23C883055B88764010E7520F421 /* Dwifft.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = Dwifft.modulemap; sourceTree = "<group>"; };
-		98397C5725850CBB22416115D138C6F4 /* Dwifft+UIKit.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Dwifft+UIKit.swift"; path = "Dwifft/Dwifft+UIKit.swift"; sourceTree = "<group>"; };
+		828F14E51A848041765765E2B52F38B9 /* ContentEquatable.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ContentEquatable.swift; path = Sources/ContentEquatable.swift; sourceTree = "<group>"; };
+		868EFC1DA7433ED1C1A59581F74329A4 /* ArraySection.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ArraySection.swift; path = Sources/ArraySection.swift; sourceTree = "<group>"; };
+		8BBF0701F8C935FC07C5B43D6CF4B904 /* ExtendedDiff.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ExtendedDiff.swift; path = Sources/Differ/ExtendedDiff.swift; sourceTree = "<group>"; };
+		93AFE0993E6AE63C47A53B1B9857D8A5 /* NestedDiff.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = NestedDiff.swift; path = Sources/Differ/NestedDiff.swift; sourceTree = "<group>"; };
+		9834538E440F4E93E599187F5642B918 /* Diff+UIKit.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Diff+UIKit.swift"; path = "Sources/Differ/Diff+UIKit.swift"; sourceTree = "<group>"; };
 		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
-		9EA66BD96168F62D09CE0606339DA7B8 /* Differ-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Differ-dummy.m"; sourceTree = "<group>"; };
 		9EDBB6807C2125C11950D1D6FDE8E5B4 /* Pods-TetrisDiffingCompetition-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-TetrisDiffingCompetition-acknowledgements.plist"; sourceTree = "<group>"; };
-		9F01C7F7F0652F5E597BD5090F82FE97 /* StagedChangeset.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = StagedChangeset.swift; path = Sources/StagedChangeset.swift; sourceTree = "<group>"; };
-		A0FE4761E223CA9EE2821ACB82F69A66 /* Differ.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Differ.xcconfig; sourceTree = "<group>"; };
-		A1CCD8028CDF7AA2577C48E288242C86 /* Dwifft-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Dwifft-prefix.pch"; sourceTree = "<group>"; };
+		A1ACCBB1B5402BB73595B6CABA9AD1DB /* Dwifft-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Dwifft-Info.plist"; sourceTree = "<group>"; };
+		A5385A855A17D93C641BCD1445CD67B1 /* ExtendedPatch+Apply.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "ExtendedPatch+Apply.swift"; path = "Sources/Differ/ExtendedPatch+Apply.swift"; sourceTree = "<group>"; };
 		A6388010A06C289FC10B15735745C751 /* Pods-TetrisDiffingCompetition.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-TetrisDiffingCompetition.modulemap"; sourceTree = "<group>"; };
-		A66D85F3A556A570B442DCEFF2668B7E /* NestedDiff.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = NestedDiff.swift; path = Sources/Differ/NestedDiff.swift; sourceTree = "<group>"; };
-		A6E88A541BE9CA10A4F108C959E3E390 /* Dwifft-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Dwifft-umbrella.h"; sourceTree = "<group>"; };
-		A950411358E83899ABD663BCFBE7B32C /* LinkedList.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = LinkedList.swift; path = Sources/Differ/LinkedList.swift; sourceTree = "<group>"; };
-		AE1D5C014EFE03671579DF8F0BBBBBC8 /* DifferenceKit-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "DifferenceKit-dummy.m"; sourceTree = "<group>"; };
-		AF0C4515BA77E045BABE55301B1EC3AE /* Patch+Sort.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Patch+Sort.swift"; path = "Sources/Differ/Patch+Sort.swift"; sourceTree = "<group>"; };
-		B0C052853CA6CA003BE703636EC8D3EE /* Diff+UIKit.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Diff+UIKit.swift"; path = "Sources/Differ/Diff+UIKit.swift"; sourceTree = "<group>"; };
+		A722D76B0130FBABBD03560E102BDD6D /* Patch.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Patch.swift; path = Sources/Differ/Patch.swift; sourceTree = "<group>"; };
+		B129DA93EE579E5DD35D02F6A4279037 /* Algorithm.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Algorithm.swift; path = Sources/Algorithm.swift; sourceTree = "<group>"; };
+		B2FA4FC69DA8CE2AC0C9EA2980B375A7 /* DifferenceKit.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = DifferenceKit.modulemap; sourceTree = "<group>"; };
+		B304148E605CB20CFFA2A80FD5A1C174 /* Differentiable.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Differentiable.swift; path = Sources/Differentiable.swift; sourceTree = "<group>"; };
+		B4ED24F4374BB25D468F28E1DAE0C882 /* NestedExtendedDiff.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = NestedExtendedDiff.swift; path = Sources/Differ/NestedExtendedDiff.swift; sourceTree = "<group>"; };
+		B6113118B95F0B56811225621DBB4A2A /* Dwifft-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Dwifft-dummy.m"; sourceTree = "<group>"; };
 		B6659A5837475AF4BAE645F02A33CBCC /* Pods-TetrisDiffingCompetition-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-TetrisDiffingCompetition-dummy.m"; sourceTree = "<group>"; };
-		B665BDF35D99BC94BFEE72887C09E2A6 /* Differentiable.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Differentiable.swift; path = Sources/Differentiable.swift; sourceTree = "<group>"; };
-		B75A718B0D6DD3C14C79FB49544864E7 /* Differ-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Differ-prefix.pch"; sourceTree = "<group>"; };
-		B8C91D217F93080DDBD58A65AE9A86E7 /* NestedExtendedDiff.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = NestedExtendedDiff.swift; path = Sources/Differ/NestedExtendedDiff.swift; sourceTree = "<group>"; };
+		BC3EA2A293AC848CDC99EB022824D0D4 /* Patch+Sort.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Patch+Sort.swift"; path = "Sources/Differ/Patch+Sort.swift"; sourceTree = "<group>"; };
+		BD1328B28C0E3FE9B680A94E227D3E4B /* DifferentiableSection.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DifferentiableSection.swift; path = Sources/DifferentiableSection.swift; sourceTree = "<group>"; };
+		C5AF27855AD258B78FA18D33F05DE638 /* Diff.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Diff.swift; path = Sources/Differ/Diff.swift; sourceTree = "<group>"; };
+		C63A8C78DF1E7B69B4B6432261D1B374 /* NestedBatchUpdate.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = NestedBatchUpdate.swift; path = Sources/Differ/NestedBatchUpdate.swift; sourceTree = "<group>"; };
+		C6B542A004D78D23F0F9191811CBE80A /* Differ-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Differ-prefix.pch"; sourceTree = "<group>"; };
 		CE4823182BDAB8CFB0C86FEC7ACDFC8E /* Pods-TetrisDiffingCompetition-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-TetrisDiffingCompetition-Info.plist"; sourceTree = "<group>"; };
-		D00E083A49B37E990582D9C639EBEB1B /* ExtendedPatch+Apply.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "ExtendedPatch+Apply.swift"; path = "Sources/Differ/ExtendedPatch+Apply.swift"; sourceTree = "<group>"; };
-		D725BC2F7B049A49959162F6262F0A35 /* UIKitExtension.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = UIKitExtension.swift; path = Sources/Extensions/UIKitExtension.swift; sourceTree = "<group>"; };
-		D8B9910267BE17C1A07B0B952157BAFD /* ElementPath.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ElementPath.swift; path = Sources/ElementPath.swift; sourceTree = "<group>"; };
-		D92A0FCE7C7767DBCE7A7ABE1CFAFDEB /* Dwifft.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Dwifft.xcconfig; sourceTree = "<group>"; };
-		DE7FA4C24DDDA611D5348758929D8D44 /* ExtendedDiff.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ExtendedDiff.swift; path = Sources/Differ/ExtendedDiff.swift; sourceTree = "<group>"; };
+		D4657E7E6C3DCCFDCEC8892858AEDC9C /* BatchUpdate.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = BatchUpdate.swift; path = Sources/Differ/BatchUpdate.swift; sourceTree = "<group>"; };
+		D52541CECCE2FC044DDAC8B3A71E7638 /* DifferenceKit-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "DifferenceKit-prefix.pch"; sourceTree = "<group>"; };
+		D6E4A6B55C7F7D48A9096B95D98E691E /* DifferenceKit-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "DifferenceKit-Info.plist"; sourceTree = "<group>"; };
+		D81617CAA1204D998E4C0C7E1B3DA8BF /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/UIKit.framework; sourceTree = DEVELOPER_DIR; };
+		DB10BBF5E77AF8C5D66D79FB0D0FD948 /* LinkedList.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = LinkedList.swift; path = Sources/Differ/LinkedList.swift; sourceTree = "<group>"; };
+		E03F425138CC3BDF25FABBA2471A21E8 /* Differ-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Differ-dummy.m"; sourceTree = "<group>"; };
+		E2531B76B446DB8A184526F59650D859 /* Changeset.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Changeset.swift; path = Sources/Changeset.swift; sourceTree = "<group>"; };
 		E3CF5CD3B9662512F3D0FD3F177AD7FF /* Pods-TetrisDiffingCompetition-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-TetrisDiffingCompetition-frameworks.sh"; sourceTree = "<group>"; };
-		EAE6D506C97EF0EF3D3EB280CD0C7C58 /* Differ-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Differ-umbrella.h"; sourceTree = "<group>"; };
-		F0A9BB6E89A0FB49AFFE18ED233FBDDF /* Dwifft-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Dwifft-dummy.m"; sourceTree = "<group>"; };
-		F64C114CBC147C6C8CD9AD971CD2623A /* AnyDifferentiable.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AnyDifferentiable.swift; path = Sources/AnyDifferentiable.swift; sourceTree = "<group>"; };
-		F958EFFBE8EB49FD362D5BD31C2C29F1 /* DifferenceKit.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = DifferenceKit.modulemap; sourceTree = "<group>"; };
-		FF024DCEACF139617EC596C45282C2F1 /* Dwifft.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = Dwifft.framework; path = Dwifft.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		EABF328E3F50C91BD7CEE1657BC88F6C /* AnyDifferentiable.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AnyDifferentiable.swift; path = Sources/AnyDifferentiable.swift; sourceTree = "<group>"; };
+		EDAA3BBE797204CE8185F46460A91AA6 /* AbstractDiffCalculator.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AbstractDiffCalculator.swift; path = Dwifft/AbstractDiffCalculator.swift; sourceTree = "<group>"; };
+		F8D67C0A88FBD16393CCF9C5ACC3B118 /* Dwifft+UIKit.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Dwifft+UIKit.swift"; path = "Dwifft/Dwifft+UIKit.swift"; sourceTree = "<group>"; };
+		F9159918FBEB28D1719B45EE5B827E69 /* Dwifft-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Dwifft-prefix.pch"; sourceTree = "<group>"; };
+		FF024DCEACF139617EC596C45282C2F1 /* Dwifft */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = Dwifft; path = Dwifft.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		51F3DCD608264E7CA0721D0C73270CA3 /* Frameworks */ = {
+		4F3CFD963E7496378A0D130EE6595460 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				9F3E29FC5D59978FA42304273D4BBC7C /* Foundation.framework in Frameworks */,
+				6ABBE9D79283A45DF1808F1F0CA9230C /* Foundation.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		A1ABBB00A18A48A7DD2FECB9F5752727 /* Frameworks */ = {
+		5C2E9C26CCC0720EAB87E373FA420357 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				95B5FE8AA04C0179D6D6AE03100A10DC /* Foundation.framework in Frameworks */,
-				A1A132C1320EC7A62BC5F323E1BC4D9F /* UIKit.framework in Frameworks */,
+				15F6CC6CFCF136253074180698D40E60 /* Foundation.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		CEFF38456BEA24070873C7A757E8E10D /* Frameworks */ = {
+		C4601385EDDEAE3BCA98747F9FFA903B /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				69E49A01811CF8FA1FE92981ABB9067F /* Foundation.framework in Frameworks */,
+				37B24BC5BF33226554CD15741B4AD523 /* Foundation.framework in Frameworks */,
+				35A8504EC24A5FED420FFB1B8F0F027A /* UIKit.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		FA7419C65CF2C799026230873A3F439E /* Frameworks */ = {
+		DC6CE01B216D75A971421F2BFD060C84 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				2A8E2EB9A3F304E4A14ED55D7D8566C8 /* Foundation.framework in Frameworks */,
+				124B80095120BE6602E0E2F1784C9B20 /* Foundation.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -181,37 +184,32 @@
 		1628BF05B4CAFDCC3549A101F5A10A17 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				E2983683FD097A93297E2F5D4E382B36 /* iOS */,
+				581D157A7B3B06F693AB3AA19A9AB32E /* iOS */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
 		};
-		29FC46FD2CBCDF0220A86BF8797B4243 /* Support Files */ = {
+		2D67DA80E68006C92A81E4885895FE3E /* Differ */ = {
 			isa = PBXGroup;
 			children = (
-				F958EFFBE8EB49FD362D5BD31C2C29F1 /* DifferenceKit.modulemap */,
-				02AA91A3DFAF4DE916567405D08F7FFD /* DifferenceKit.xcconfig */,
-				AE1D5C014EFE03671579DF8F0BBBBBC8 /* DifferenceKit-dummy.m */,
-				3C120AC434737CAF533D25C986CB894B /* DifferenceKit-Info.plist */,
-				73B957CD8D20DAF601A573C5D10B795D /* DifferenceKit-prefix.pch */,
-				228E4BCDBF3744055B46C67CFC481F03 /* DifferenceKit-umbrella.h */,
+				D4657E7E6C3DCCFDCEC8892858AEDC9C /* BatchUpdate.swift */,
+				C5AF27855AD258B78FA18D33F05DE638 /* Diff.swift */,
+				9834538E440F4E93E599187F5642B918 /* Diff+UIKit.swift */,
+				8BBF0701F8C935FC07C5B43D6CF4B904 /* ExtendedDiff.swift */,
+				45F024918B77418CF6322DB322E3E014 /* ExtendedPatch.swift */,
+				A5385A855A17D93C641BCD1445CD67B1 /* ExtendedPatch+Apply.swift */,
+				6552FE97A9B2779A3F5F45E73F9699B1 /* GenericPatch.swift */,
+				DB10BBF5E77AF8C5D66D79FB0D0FD948 /* LinkedList.swift */,
+				C63A8C78DF1E7B69B4B6432261D1B374 /* NestedBatchUpdate.swift */,
+				93AFE0993E6AE63C47A53B1B9857D8A5 /* NestedDiff.swift */,
+				B4ED24F4374BB25D468F28E1DAE0C882 /* NestedExtendedDiff.swift */,
+				A722D76B0130FBABBD03560E102BDD6D /* Patch.swift */,
+				43177AB8E391C12E8A760A2047C178A4 /* Patch+Apply.swift */,
+				BC3EA2A293AC848CDC99EB022824D0D4 /* Patch+Sort.swift */,
+				60FB08B45592CCEEE4D43300A3DC765D /* Support Files */,
 			);
-			name = "Support Files";
-			path = "../Target Support Files/DifferenceKit";
-			sourceTree = "<group>";
-		};
-		3EB3CCF8C8198AD6AADB564B0EB9B3DB /* Dwifft */ = {
-			isa = PBXGroup;
-			children = (
-				2125EC56060050F5FC11F116E8576449 /* AbstractDiffCalculator.swift */,
-				84E3B7EDF8088C587F6AE8C216BE7226 /* Dwifft.swift */,
-				32D107F213C410523E9EB06CDCA75BC3 /* Dwifft+AppKit.swift */,
-				98397C5725850CBB22416115D138C6F4 /* Dwifft+UIKit.swift */,
-				2AF5AA384975A1A0AFDA161936312DE6 /* SectionedValues.swift */,
-				5587B8FE71ECA0D793F5C45E028B53BD /* Support Files */,
-			);
-			name = Dwifft;
-			path = Dwifft;
+			name = Differ;
+			path = Differ;
 			sourceTree = "<group>";
 		};
 		4507D637FDBCCE7DE0DECB05477E1874 /* Targets Support Files */ = {
@@ -222,90 +220,62 @@
 			name = "Targets Support Files";
 			sourceTree = "<group>";
 		};
-		5587B8FE71ECA0D793F5C45E028B53BD /* Support Files */ = {
+		455B8E0A5C0B5ADFE288A67C98DBFB2E /* DifferenceKit */ = {
 			isa = PBXGroup;
 			children = (
-				9319B23C883055B88764010E7520F421 /* Dwifft.modulemap */,
-				D92A0FCE7C7767DBCE7A7ABE1CFAFDEB /* Dwifft.xcconfig */,
-				F0A9BB6E89A0FB49AFFE18ED233FBDDF /* Dwifft-dummy.m */,
-				5F3B7EC07024BF0481D69BF2A10CC351 /* Dwifft-Info.plist */,
-				A1CCD8028CDF7AA2577C48E288242C86 /* Dwifft-prefix.pch */,
-				A6E88A541BE9CA10A4F108C959E3E390 /* Dwifft-umbrella.h */,
+				FF91F670DC94034D67FE835BF71D7BD1 /* Core */,
+				F7A2B71FBB947F1209AE808EBBD0B7F8 /* Support Files */,
+				9D1857F19D86BD805C92363041548CF7 /* UIKitExtension */,
 			);
-			name = "Support Files";
-			path = "../Target Support Files/Dwifft";
+			name = DifferenceKit;
+			path = DifferenceKit;
 			sourceTree = "<group>";
 		};
-		5CEF50791CD8B943F54CC450A01625A2 /* UIKitExtension */ = {
+		581D157A7B3B06F693AB3AA19A9AB32E /* iOS */ = {
 			isa = PBXGroup;
 			children = (
-				D725BC2F7B049A49959162F6262F0A35 /* UIKitExtension.swift */,
+				5D0629B8BF330FF9DE71ABB83307CFC1 /* Foundation.framework */,
+				D81617CAA1204D998E4C0C7E1B3DA8BF /* UIKit.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		60FB08B45592CCEEE4D43300A3DC765D /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				00FFF9395D48EB5F7357C4190BA1868B /* Differ.modulemap */,
+				E03F425138CC3BDF25FABBA2471A21E8 /* Differ-dummy.m */,
+				299CBEE661CB902E75EDA79FE912315D /* Differ-Info.plist */,
+				C6B542A004D78D23F0F9191811CBE80A /* Differ-prefix.pch */,
+				78995DC8760007D579E56ACDABEADCC2 /* Differ-umbrella.h */,
+				548193DDD9998F1D41487DBDDD7DD5EB /* Differ.debug.xcconfig */,
+				57D088A0A9D097D6FEA5011C94304924 /* Differ.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/Differ";
+			sourceTree = "<group>";
+		};
+		9D1857F19D86BD805C92363041548CF7 /* UIKitExtension */ = {
+			isa = PBXGroup;
+			children = (
+				512B086F9B33D12AD60FFF7E2846FFDF /* UIKitExtension.swift */,
 			);
 			name = UIKitExtension;
 			sourceTree = "<group>";
 		};
-		69BDA9F8C9DC1815115EBA5E0D17C010 /* Products */ = {
+		C5ED369789D70891F7900805478867FF /* Support Files */ = {
 			isa = PBXGroup;
 			children = (
-				3436D7C5225069490C685D77EB2E7F20 /* Differ.framework */,
-				797B1BBC3E03CD39B8CB79D79BCFF843 /* DifferenceKit.framework */,
-				FF024DCEACF139617EC596C45282C2F1 /* Dwifft.framework */,
-				11D3B179A0EFC7A07824ABDCA7E4445B /* Pods_TetrisDiffingCompetition.framework */,
-			);
-			name = Products;
-			sourceTree = "<group>";
-		};
-		A940328384AB70CC7936F5EED5BC871D /* Differ */ = {
-			isa = PBXGroup;
-			children = (
-				4DF3A8001C346FEBC72C0B3249254D42 /* BatchUpdate.swift */,
-				4E3C158F34E96AFD9FC3E86EE1D7EF25 /* Diff.swift */,
-				B0C052853CA6CA003BE703636EC8D3EE /* Diff+UIKit.swift */,
-				DE7FA4C24DDDA611D5348758929D8D44 /* ExtendedDiff.swift */,
-				0DF429CF740882ACEDDD9C155C75F417 /* ExtendedPatch.swift */,
-				D00E083A49B37E990582D9C639EBEB1B /* ExtendedPatch+Apply.swift */,
-				5AE429FE9D6408A30E7A2B426087351F /* GenericPatch.swift */,
-				A950411358E83899ABD663BCFBE7B32C /* LinkedList.swift */,
-				8455B459D07E14EE0C45566C2F6C78BD /* NestedBatchUpdate.swift */,
-				A66D85F3A556A570B442DCEFF2668B7E /* NestedDiff.swift */,
-				B8C91D217F93080DDBD58A65AE9A86E7 /* NestedExtendedDiff.swift */,
-				224FF600B1CC80710EDBCF8B9A5FD21A /* Patch.swift */,
-				831FF21B89610B1F6A9BE6FDC1986ADA /* Patch+Apply.swift */,
-				AF0C4515BA77E045BABE55301B1EC3AE /* Patch+Sort.swift */,
-				B2F0D94A73C2AE9EBD8092464325988C /* Support Files */,
-			);
-			name = Differ;
-			path = Differ;
-			sourceTree = "<group>";
-		};
-		A949C8B0B75D8F8A21848950C8F863BD /* Core */ = {
-			isa = PBXGroup;
-			children = (
-				21CED73B2BE29D300F98AC595323AB8C /* Algorithm.swift */,
-				F64C114CBC147C6C8CD9AD971CD2623A /* AnyDifferentiable.swift */,
-				2F9E1ABFBB092E059FD24C6886FDC369 /* ArraySection.swift */,
-				3A3520C56D702FA28E707497CA8E4E6D /* Changeset.swift */,
-				1F5A079A03662392C97A431AA138E35B /* ContentEquatable.swift */,
-				B665BDF35D99BC94BFEE72887C09E2A6 /* Differentiable.swift */,
-				828D169E859DF096C2B8A0A13E5C8416 /* DifferentiableSection.swift */,
-				D8B9910267BE17C1A07B0B952157BAFD /* ElementPath.swift */,
-				9F01C7F7F0652F5E597BD5090F82FE97 /* StagedChangeset.swift */,
-			);
-			name = Core;
-			sourceTree = "<group>";
-		};
-		B2F0D94A73C2AE9EBD8092464325988C /* Support Files */ = {
-			isa = PBXGroup;
-			children = (
-				8499FC11BB35D86FB9FF19B683F0FB00 /* Differ.modulemap */,
-				A0FE4761E223CA9EE2821ACB82F69A66 /* Differ.xcconfig */,
-				9EA66BD96168F62D09CE0606339DA7B8 /* Differ-dummy.m */,
-				89717EC8244B4B58BC7B95BCDDED8643 /* Differ-Info.plist */,
-				B75A718B0D6DD3C14C79FB49544864E7 /* Differ-prefix.pch */,
-				EAE6D506C97EF0EF3D3EB280CD0C7C58 /* Differ-umbrella.h */,
+				0601E1DC9A132B5C6CD794E72F0B4CCB /* Dwifft.modulemap */,
+				B6113118B95F0B56811225621DBB4A2A /* Dwifft-dummy.m */,
+				A1ACCBB1B5402BB73595B6CABA9AD1DB /* Dwifft-Info.plist */,
+				F9159918FBEB28D1719B45EE5B827E69 /* Dwifft-prefix.pch */,
+				77C36FDE1C216E33F8E63C601980890F /* Dwifft-umbrella.h */,
+				44C53AF3A6DA1A448D7D0DF0E2E8BF2F /* Dwifft.debug.xcconfig */,
+				349CD86D5ACB89AF6BAC5EBF7318C863 /* Dwifft.release.xcconfig */,
 			);
 			name = "Support Files";
-			path = "../Target Support Files/Differ";
+			path = "../Target Support Files/Dwifft";
 			sourceTree = "<group>";
 		};
 		CF1408CF629C7361332E53B88F7BD30C = {
@@ -314,39 +284,30 @@
 				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
 				1628BF05B4CAFDCC3549A101F5A10A17 /* Frameworks */,
 				DDA67D2C8DCFE1F325C19099743EB668 /* Pods */,
-				69BDA9F8C9DC1815115EBA5E0D17C010 /* Products */,
+				D06F731157979FE6F0C00D0951944F9F /* Products */,
 				4507D637FDBCCE7DE0DECB05477E1874 /* Targets Support Files */,
 			);
 			sourceTree = "<group>";
 		};
-		D2EFC9D1788C094D3D8F67DA16571747 /* DifferenceKit */ = {
+		D06F731157979FE6F0C00D0951944F9F /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				A949C8B0B75D8F8A21848950C8F863BD /* Core */,
-				29FC46FD2CBCDF0220A86BF8797B4243 /* Support Files */,
-				5CEF50791CD8B943F54CC450A01625A2 /* UIKitExtension */,
+				3436D7C5225069490C685D77EB2E7F20 /* Differ */,
+				797B1BBC3E03CD39B8CB79D79BCFF843 /* DifferenceKit */,
+				FF024DCEACF139617EC596C45282C2F1 /* Dwifft */,
+				11D3B179A0EFC7A07824ABDCA7E4445B /* Pods-TetrisDiffingCompetition */,
 			);
-			name = DifferenceKit;
-			path = DifferenceKit;
+			name = Products;
 			sourceTree = "<group>";
 		};
 		DDA67D2C8DCFE1F325C19099743EB668 /* Pods */ = {
 			isa = PBXGroup;
 			children = (
-				A940328384AB70CC7936F5EED5BC871D /* Differ */,
-				D2EFC9D1788C094D3D8F67DA16571747 /* DifferenceKit */,
-				3EB3CCF8C8198AD6AADB564B0EB9B3DB /* Dwifft */,
+				2D67DA80E68006C92A81E4885895FE3E /* Differ */,
+				455B8E0A5C0B5ADFE288A67C98DBFB2E /* DifferenceKit */,
+				F67505C8E2307BA49524E0846EE7985A /* Dwifft */,
 			);
 			name = Pods;
-			sourceTree = "<group>";
-		};
-		E2983683FD097A93297E2F5D4E382B36 /* iOS */ = {
-			isa = PBXGroup;
-			children = (
-				436BAA54A31999B53B3CC7115C55FE50 /* Foundation.framework */,
-				312B988EF117AE4DE76A268D970131FE /* UIKit.framework */,
-			);
-			name = iOS;
 			sourceTree = "<group>";
 		};
 		E9A3D9E5AF88509595508274376C7CD1 /* Pods-TetrisDiffingCompetition */ = {
@@ -366,38 +327,83 @@
 			path = "Target Support Files/Pods-TetrisDiffingCompetition";
 			sourceTree = "<group>";
 		};
+		F67505C8E2307BA49524E0846EE7985A /* Dwifft */ = {
+			isa = PBXGroup;
+			children = (
+				EDAA3BBE797204CE8185F46460A91AA6 /* AbstractDiffCalculator.swift */,
+				6E60752A496B5E62D783531289E4422F /* Dwifft.swift */,
+				0DA4378DF2241A62B1072543345BD7D7 /* Dwifft+AppKit.swift */,
+				F8D67C0A88FBD16393CCF9C5ACC3B118 /* Dwifft+UIKit.swift */,
+				02C162B8BB321DE97498FD28B250C526 /* SectionedValues.swift */,
+				C5ED369789D70891F7900805478867FF /* Support Files */,
+			);
+			name = Dwifft;
+			path = Dwifft;
+			sourceTree = "<group>";
+		};
+		F7A2B71FBB947F1209AE808EBBD0B7F8 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				B2FA4FC69DA8CE2AC0C9EA2980B375A7 /* DifferenceKit.modulemap */,
+				343A8DBA25A222B9CC7E336905736BCD /* DifferenceKit-dummy.m */,
+				D6E4A6B55C7F7D48A9096B95D98E691E /* DifferenceKit-Info.plist */,
+				D52541CECCE2FC044DDAC8B3A71E7638 /* DifferenceKit-prefix.pch */,
+				1A31D3F76B4332BA34DA63BA1B8EAE84 /* DifferenceKit-umbrella.h */,
+				1D819F4891512297835FD883E1349F8D /* DifferenceKit.debug.xcconfig */,
+				5790758B687A4CBCDE245DC49877AD65 /* DifferenceKit.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/DifferenceKit";
+			sourceTree = "<group>";
+		};
+		FF91F670DC94034D67FE835BF71D7BD1 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				B129DA93EE579E5DD35D02F6A4279037 /* Algorithm.swift */,
+				EABF328E3F50C91BD7CEE1657BC88F6C /* AnyDifferentiable.swift */,
+				868EFC1DA7433ED1C1A59581F74329A4 /* ArraySection.swift */,
+				E2531B76B446DB8A184526F59650D859 /* Changeset.swift */,
+				828F14E51A848041765765E2B52F38B9 /* ContentEquatable.swift */,
+				B304148E605CB20CFFA2A80FD5A1C174 /* Differentiable.swift */,
+				BD1328B28C0E3FE9B680A94E227D3E4B /* DifferentiableSection.swift */,
+				3E1F8B8C751FA0ED18A94811F8DDAA12 /* ElementPath.swift */,
+				73013EF9ABC8916B5432F170C326CC50 /* StagedChangeset.swift */,
+			);
+			name = Core;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXHeadersBuildPhase section */
-		3EBBA0E8CBC956ED5DAAA86860B60735 /* Headers */ = {
+		5557F270DCAD86722A33348CAADB9C83 /* Headers */ = {
 			isa = PBXHeadersBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				12EBD748B4E2669B6B362A0B7A6E262A /* Differ-umbrella.h in Headers */,
+				A47D079114872FDF390C4A963C4C4E18 /* Pods-TetrisDiffingCompetition-umbrella.h in Headers */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		B7F1943802E8736187005871BB4F6723 /* Headers */ = {
+		8B851D1FAA5056377027CBC788175E56 /* Headers */ = {
 			isa = PBXHeadersBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				7D98B888ACA1822CD885AE930EB9F1DA /* Dwifft-umbrella.h in Headers */,
+				B1C7C0469EF574000ABC382E90725916 /* DifferenceKit-umbrella.h in Headers */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		BE88D82B9F381D56B1CFB78E49422015 /* Headers */ = {
+		D6FE675E771BC9D558A379462E7C8043 /* Headers */ = {
 			isa = PBXHeadersBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				AF995689696F641F6A6D86B78E02A51C /* Pods-TetrisDiffingCompetition-umbrella.h in Headers */,
+				813A3B5FDFB436784AD9D207C1489F91 /* Dwifft-umbrella.h in Headers */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		DC4A05C8FFB1D18BEEE538820C8BF7C5 /* Headers */ = {
+		EB02814871AAE8465D88E3F4A850DF07 /* Headers */ = {
 			isa = PBXHeadersBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				415F1768D4A09AA845C70E29B03D7818 /* DifferenceKit-umbrella.h in Headers */,
+				5623E84E9F726BC98BE4FA811D6D7657 /* Differ-umbrella.h in Headers */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -406,33 +412,33 @@
 /* Begin PBXNativeTarget section */
 		095F928C6C1CE4136650687A725AA189 /* Pods-TetrisDiffingCompetition */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = B8B93E9B89D83FF40BC6B1F950010475 /* Build configuration list for PBXNativeTarget "Pods-TetrisDiffingCompetition" */;
+			buildConfigurationList = 62896916CC92417CBC4AA6B77654BFD3 /* Build configuration list for PBXNativeTarget "Pods-TetrisDiffingCompetition" */;
 			buildPhases = (
-				BE88D82B9F381D56B1CFB78E49422015 /* Headers */,
-				D49FF742E546F057FA630D8CF78202E6 /* Sources */,
-				FA7419C65CF2C799026230873A3F439E /* Frameworks */,
-				EB5095FEE2CA1CB260B0298408488016 /* Resources */,
+				5557F270DCAD86722A33348CAADB9C83 /* Headers */,
+				9B3333186F7333DF22ABD5BE7E7A47CD /* Sources */,
+				DC6CE01B216D75A971421F2BFD060C84 /* Frameworks */,
+				9763949EC9B2A1478D15CBA66C3C968A /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				4B2DC14944AEF8604C5BA0FC13007E39 /* PBXTargetDependency */,
-				C6EABF2E3C0850FB719BD38559F8AB41 /* PBXTargetDependency */,
-				7E3024983142921B79152622248F8B85 /* PBXTargetDependency */,
+				1C20CBD1AAB74AFD16620D46D6D9F7AB /* PBXTargetDependency */,
+				3CFCE8DC3AA5A2E5712317363B858198 /* PBXTargetDependency */,
+				85447F259AB659070EBB9EC8073008EF /* PBXTargetDependency */,
 			);
 			name = "Pods-TetrisDiffingCompetition";
-			productName = "Pods-TetrisDiffingCompetition";
-			productReference = 11D3B179A0EFC7A07824ABDCA7E4445B /* Pods_TetrisDiffingCompetition.framework */;
+			productName = Pods_TetrisDiffingCompetition;
+			productReference = 11D3B179A0EFC7A07824ABDCA7E4445B /* Pods-TetrisDiffingCompetition */;
 			productType = "com.apple.product-type.framework";
 		};
 		4255A53C9FC46E2A6605D689307219F6 /* Dwifft */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 67375D2293447FAF29DF2E5022FF51F7 /* Build configuration list for PBXNativeTarget "Dwifft" */;
+			buildConfigurationList = 5E79F1B3ECA78D4E08100E0E10691065 /* Build configuration list for PBXNativeTarget "Dwifft" */;
 			buildPhases = (
-				B7F1943802E8736187005871BB4F6723 /* Headers */,
-				40331C885CE19F8625C67402AE78230A /* Sources */,
-				CEFF38456BEA24070873C7A757E8E10D /* Frameworks */,
-				E95C69620542908F55D87BBD7BCF3392 /* Resources */,
+				D6FE675E771BC9D558A379462E7C8043 /* Headers */,
+				C88B0067FF88F4D746F38252CB1B768B /* Sources */,
+				5C2E9C26CCC0720EAB87E373FA420357 /* Frameworks */,
+				908742DF80CF1A06B4162499090589E2 /* Resources */,
 			);
 			buildRules = (
 			);
@@ -440,17 +446,17 @@
 			);
 			name = Dwifft;
 			productName = Dwifft;
-			productReference = FF024DCEACF139617EC596C45282C2F1 /* Dwifft.framework */;
+			productReference = FF024DCEACF139617EC596C45282C2F1 /* Dwifft */;
 			productType = "com.apple.product-type.framework";
 		};
 		8FC6E51285E4FD828A61BEFD2100CD64 /* DifferenceKit */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 4964428F37A0747A03B56AB736AA678D /* Build configuration list for PBXNativeTarget "DifferenceKit" */;
+			buildConfigurationList = E87BED1E88A2EBF4C18A771A2403E2AD /* Build configuration list for PBXNativeTarget "DifferenceKit" */;
 			buildPhases = (
-				DC4A05C8FFB1D18BEEE538820C8BF7C5 /* Headers */,
-				7AC03A17A5E2C97ADAE4B7EA89095DD6 /* Sources */,
-				A1ABBB00A18A48A7DD2FECB9F5752727 /* Frameworks */,
-				037550BD909A80DB4B511DEEC8159A80 /* Resources */,
+				8B851D1FAA5056377027CBC788175E56 /* Headers */,
+				45C5E79990ACC483A3FF8CD4F153F46F /* Sources */,
+				C4601385EDDEAE3BCA98747F9FFA903B /* Frameworks */,
+				86B059767B0BB2A52EA579758DAC8624 /* Resources */,
 			);
 			buildRules = (
 			);
@@ -458,17 +464,17 @@
 			);
 			name = DifferenceKit;
 			productName = DifferenceKit;
-			productReference = 797B1BBC3E03CD39B8CB79D79BCFF843 /* DifferenceKit.framework */;
+			productReference = 797B1BBC3E03CD39B8CB79D79BCFF843 /* DifferenceKit */;
 			productType = "com.apple.product-type.framework";
 		};
 		A325783180C9BEB3D60A7CAD046D1CF8 /* Differ */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 487DA00BBCA7B6915A312D8B580A5FDA /* Build configuration list for PBXNativeTarget "Differ" */;
+			buildConfigurationList = BB42A786B28E307428E776D27E0E7F66 /* Build configuration list for PBXNativeTarget "Differ" */;
 			buildPhases = (
-				3EBBA0E8CBC956ED5DAAA86860B60735 /* Headers */,
-				9D3454020058A5D289D3B6D7CF0B3B76 /* Sources */,
-				51F3DCD608264E7CA0721D0C73270CA3 /* Frameworks */,
-				E891012EBF08B3A166D581556CECC80C /* Resources */,
+				EB02814871AAE8465D88E3F4A850DF07 /* Headers */,
+				A25C660F58896AA24D4973AB429A2A82 /* Sources */,
+				4F3CFD963E7496378A0D130EE6595460 /* Frameworks */,
+				265422B6C36F7D4169A55319982FB509 /* Resources */,
 			);
 			buildRules = (
 			);
@@ -476,7 +482,7 @@
 			);
 			name = Differ;
 			productName = Differ;
-			productReference = 3436D7C5225069490C685D77EB2E7F20 /* Differ.framework */;
+			productReference = 3436D7C5225069490C685D77EB2E7F20 /* Differ */;
 			productType = "com.apple.product-type.framework";
 		};
 /* End PBXNativeTarget section */
@@ -485,18 +491,21 @@
 		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
-				LastSwiftUpdateCheck = 1100;
-				LastUpgradeCheck = 1100;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
 			};
 			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
-			compatibilityVersion = "Xcode 9.3";
+			compatibilityVersion = "Xcode 10.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
+				Base,
 				en,
 			);
 			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
-			productRefGroup = 69BDA9F8C9DC1815115EBA5E0D17C010 /* Products */;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 100;
+			productRefGroup = D06F731157979FE6F0C00D0951944F9F /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
@@ -509,28 +518,28 @@
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		037550BD909A80DB4B511DEEC8159A80 /* Resources */ = {
+		265422B6C36F7D4169A55319982FB509 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		E891012EBF08B3A166D581556CECC80C /* Resources */ = {
+		86B059767B0BB2A52EA579758DAC8624 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		E95C69620542908F55D87BBD7BCF3392 /* Resources */ = {
+		908742DF80CF1A06B4162499090589E2 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		EB5095FEE2CA1CB260B0298408488016 /* Resources */ = {
+		9763949EC9B2A1478D15CBA66C3C968A /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -540,156 +549,95 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		40331C885CE19F8625C67402AE78230A /* Sources */ = {
+		45C5E79990ACC483A3FF8CD4F153F46F /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				0B28AF4E12913AC5EEBAF7499182DF0B /* AbstractDiffCalculator.swift in Sources */,
-				4452A4C261337D00D753E7E3A12B8506 /* Dwifft+AppKit.swift in Sources */,
-				8F958A757695F959363483AF5B109D64 /* Dwifft+UIKit.swift in Sources */,
-				DF3B83C81214CC3290255C922E55DDF1 /* Dwifft-dummy.m in Sources */,
-				894969C74BE3934962FF7FCBBC0BF161 /* Dwifft.swift in Sources */,
-				1ADD9D0AD5F0657B7809864B756BC155 /* SectionedValues.swift in Sources */,
+				C7235B1C84BAB35F7E90F0E159A7A252 /* Algorithm.swift in Sources */,
+				0AB40297B468206A4BD08A45D3AC51FA /* AnyDifferentiable.swift in Sources */,
+				A5D57A94F2F8B1FA17C65F9928B61440 /* ArraySection.swift in Sources */,
+				8DA049920C347ECC072E826C4006E021 /* Changeset.swift in Sources */,
+				9DB9E18DE8B1E43E83E4D186DD8E09E2 /* ContentEquatable.swift in Sources */,
+				F8E033882A4B2C4D2881A1CBFB592F4F /* DifferenceKit-dummy.m in Sources */,
+				41AEE5B29AFCAC6DBC4A95ED3D95D5F4 /* Differentiable.swift in Sources */,
+				04091C27E18CD17C1C8F27BE2C453BF3 /* DifferentiableSection.swift in Sources */,
+				F3B2BAFF2A5867769DC7939391051ED7 /* ElementPath.swift in Sources */,
+				4DC8B4CB27B920D39BBD2A8A3144C5BC /* StagedChangeset.swift in Sources */,
+				D9DBC3163936579B7A198AA20CCB06A3 /* UIKitExtension.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		7AC03A17A5E2C97ADAE4B7EA89095DD6 /* Sources */ = {
+		9B3333186F7333DF22ABD5BE7E7A47CD /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				6337B1CB8E70BB3DFCCF28094BE767E0 /* Algorithm.swift in Sources */,
-				F708697A52F360A7EE31AF32FEAE59C4 /* AnyDifferentiable.swift in Sources */,
-				B8F094023409FABD658A5A3A3808003D /* ArraySection.swift in Sources */,
-				5C33744E1171856F1CBB28D3AA370876 /* Changeset.swift in Sources */,
-				4BD0E14873B97BED808F4E8470E09612 /* ContentEquatable.swift in Sources */,
-				A5188667949D35E0BCB83110C8DF2578 /* DifferenceKit-dummy.m in Sources */,
-				0EBEB5F2BA07691EE34A8D76716F81FB /* Differentiable.swift in Sources */,
-				656EDDF326CD8D6ED3535ACD7BCB30EF /* DifferentiableSection.swift in Sources */,
-				CBB37D4AF0C240A9E18F82164AAF32E6 /* ElementPath.swift in Sources */,
-				EFF8ED84DE4A35DCE50F5790FABC65C2 /* StagedChangeset.swift in Sources */,
-				8D001D646C7CAE0EA11FDEE3239FC2BB /* UIKitExtension.swift in Sources */,
+				B15E1C518C6F306FF4C4DB00D01B6458 /* Pods-TetrisDiffingCompetition-dummy.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		9D3454020058A5D289D3B6D7CF0B3B76 /* Sources */ = {
+		A25C660F58896AA24D4973AB429A2A82 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				70B0E7E2FCECA1C5EF0A25AE5EDC929F /* BatchUpdate.swift in Sources */,
-				5487980467298C4685ADC15A3E50FC25 /* Diff+UIKit.swift in Sources */,
-				24F0C132776E7533DFE4B2798108BD4E /* Diff.swift in Sources */,
-				99AA0EDF7B04174FE57B2263E0709E37 /* Differ-dummy.m in Sources */,
-				3DA110531124A92F30C27D6143B86A3C /* ExtendedDiff.swift in Sources */,
-				48B7B7103575D409797B196B6BC8B98B /* ExtendedPatch+Apply.swift in Sources */,
-				E2B8418CE532EC58CFA6A54716C581DD /* ExtendedPatch.swift in Sources */,
-				86EDDBD1F15C07F859FE981A2A30DD53 /* GenericPatch.swift in Sources */,
-				2B70BB22326B62FE2AA9CE70C1D5C86C /* LinkedList.swift in Sources */,
-				1E22FB4326C898BB58C33850A764C83E /* NestedBatchUpdate.swift in Sources */,
-				D24D7A1D5A53E3A27DBD7A2A7DECC2AE /* NestedDiff.swift in Sources */,
-				23DCAA16FE5D3E1027A53B7AB64C56AB /* NestedExtendedDiff.swift in Sources */,
-				B3BDD30C1D2D6C9E12FB34B760AF50FC /* Patch+Apply.swift in Sources */,
-				1AD3936463A87AD6F653F9CC8EEA0CB2 /* Patch+Sort.swift in Sources */,
-				F5B677C3748ABF1722F54D1C0A5FFE3F /* Patch.swift in Sources */,
+				488C9EF8A65EEEFF084DBD9D67B986E2 /* BatchUpdate.swift in Sources */,
+				2491206FA6B1D847D61244366869F57A /* Diff.swift in Sources */,
+				32D31E0684B9382ACC8D14D18BAF38D4 /* Diff+UIKit.swift in Sources */,
+				EF40F5CBC670407FC67E2AFB0CD04F19 /* Differ-dummy.m in Sources */,
+				749E97B55C9F6A9E3626E501F673D7F5 /* ExtendedDiff.swift in Sources */,
+				E5F9B2CD180CF15C774492B89997D00C /* ExtendedPatch.swift in Sources */,
+				8766DC6FA9CE6208C743F4D71D521253 /* ExtendedPatch+Apply.swift in Sources */,
+				594A5D39D15B1E8EF534B341B930534C /* GenericPatch.swift in Sources */,
+				7CA45AC57332945489DE25BC09B7D0CE /* LinkedList.swift in Sources */,
+				3CA953289153B9FFA568DCA3EF3D2A16 /* NestedBatchUpdate.swift in Sources */,
+				94B54F89FDF2E293A6ACFC7B428E057B /* NestedDiff.swift in Sources */,
+				6C5DEFB7FB5BE4854D264EEC19B35FEA /* NestedExtendedDiff.swift in Sources */,
+				0853477600204B25A81A201E610A8A63 /* Patch.swift in Sources */,
+				78D0855BB669D75270593A6B9CEDF07B /* Patch+Apply.swift in Sources */,
+				898820F9065A75BDE0A811AB1DD03C25 /* Patch+Sort.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		D49FF742E546F057FA630D8CF78202E6 /* Sources */ = {
+		C88B0067FF88F4D746F38252CB1B768B /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				168661C2DCB87555BB6B072C661CCDE3 /* Pods-TetrisDiffingCompetition-dummy.m in Sources */,
+				72285AFB21347EF18C1BD52045EB5771 /* AbstractDiffCalculator.swift in Sources */,
+				89513286BB6A157025F4FE7B1D9CB9E9 /* Dwifft.swift in Sources */,
+				D56DEF7BEA441E62C0A9FC2316EE1409 /* Dwifft+AppKit.swift in Sources */,
+				CE128A631F03A2C2F3C9D5A22255E6F2 /* Dwifft+UIKit.swift in Sources */,
+				46B1A18EE45DA6580C5CB12B2DB97D06 /* Dwifft-dummy.m in Sources */,
+				142336630217B0813CA3308D6485417E /* SectionedValues.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		4B2DC14944AEF8604C5BA0FC13007E39 /* PBXTargetDependency */ = {
+		1C20CBD1AAB74AFD16620D46D6D9F7AB /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = Differ;
 			target = A325783180C9BEB3D60A7CAD046D1CF8 /* Differ */;
-			targetProxy = 9976D6C743864D67EC38B23A97367A42 /* PBXContainerItemProxy */;
+			targetProxy = FE50487005169EBC277544A8BB74A2A0 /* PBXContainerItemProxy */;
 		};
-		7E3024983142921B79152622248F8B85 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			name = Dwifft;
-			target = 4255A53C9FC46E2A6605D689307219F6 /* Dwifft */;
-			targetProxy = 77933B737EF9B3D6F2944891974A13A4 /* PBXContainerItemProxy */;
-		};
-		C6EABF2E3C0850FB719BD38559F8AB41 /* PBXTargetDependency */ = {
+		3CFCE8DC3AA5A2E5712317363B858198 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = DifferenceKit;
 			target = 8FC6E51285E4FD828A61BEFD2100CD64 /* DifferenceKit */;
-			targetProxy = 53900EE0729D6104C682D60D6FE4E1EB /* PBXContainerItemProxy */;
+			targetProxy = 7C43E6E9687132387FA46B1CA615FED0 /* PBXContainerItemProxy */;
+		};
+		85447F259AB659070EBB9EC8073008EF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Dwifft;
+			target = 4255A53C9FC46E2A6605D689307219F6 /* Dwifft */;
+			targetProxy = 60DB091677C63D12D59BB47742DE9171 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
-		257497152829C177993B5EC99C1D227A /* Release */ = {
+		37A241EA72932480060F6F439509C4C2 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 349CD86D5ACB89AF6BAC5EBF7318C863 /* Dwifft.release.xcconfig */;
 			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				CLANG_ANALYZER_NONNULL = YES;
-				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
-				CLANG_CXX_LIBRARY = "libc++";
-				CLANG_ENABLE_MODULES = YES;
-				CLANG_ENABLE_OBJC_ARC = YES;
-				CLANG_ENABLE_OBJC_WEAK = YES;
-				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
-				CLANG_WARN_BOOL_CONVERSION = YES;
-				CLANG_WARN_COMMA = YES;
-				CLANG_WARN_CONSTANT_CONVERSION = YES;
-				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
-				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
-				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
-				CLANG_WARN_EMPTY_BODY = YES;
-				CLANG_WARN_ENUM_CONVERSION = YES;
-				CLANG_WARN_INFINITE_RECURSION = YES;
-				CLANG_WARN_INT_CONVERSION = YES;
-				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
-				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
-				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
-				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
-				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
-				CLANG_WARN_STRICT_PROTOTYPES = YES;
-				CLANG_WARN_SUSPICIOUS_MOVE = YES;
-				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
-				CLANG_WARN_UNREACHABLE_CODE = YES;
-				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				COPY_PHASE_STRIP = NO;
-				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				ENABLE_NS_ASSERTIONS = NO;
-				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu11;
-				GCC_NO_COMMON_BLOCKS = YES;
-				GCC_PREPROCESSOR_DEFINITIONS = (
-					"POD_CONFIGURATION_RELEASE=1",
-					"$(inherited)",
-				);
-				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
-				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
-				GCC_WARN_UNDECLARED_SELECTOR = YES;
-				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
-				GCC_WARN_UNUSED_FUNCTION = YES;
-				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
-				MTL_ENABLE_DEBUG_INFO = NO;
-				MTL_FAST_MATH = YES;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRIP_INSTALLED_PRODUCT = NO;
-				SWIFT_COMPILATION_MODE = wholemodule;
-				SWIFT_OPTIMIZATION_LEVEL = "-O";
-				SWIFT_VERSION = 5.0;
-				SYMROOT = "${SRCROOT}/../build";
-			};
-			name = Release;
-		};
-		32A9D0A5E7BE4122DAF54833AD4CBCE4 /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = A0FE4761E223CA9EE2821ACB82F69A66 /* Differ.xcconfig */;
-			buildSettings = {
-				CODE_SIGN_IDENTITY = "";
 				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
 				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
@@ -698,81 +646,12 @@
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				GCC_PREFIX_HEADER = "Target Support Files/Differ/Differ-prefix.pch";
-				INFOPLIST_FILE = "Target Support Files/Differ/Differ-Info.plist";
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@loader_path/Frameworks",
-				);
-				MODULEMAP_FILE = "Target Support Files/Differ/Differ.modulemap";
-				PRODUCT_MODULE_NAME = Differ;
-				PRODUCT_NAME = Differ;
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VALIDATE_PRODUCT = YES;
-				VERSIONING_SYSTEM = "apple-generic";
-				VERSION_INFO_PREFIX = "";
-			};
-			name = Release;
-		};
-		541C887690F1912D42203DB5C2F64C90 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = A0FE4761E223CA9EE2821ACB82F69A66 /* Differ.xcconfig */;
-			buildSettings = {
-				CODE_SIGN_IDENTITY = "";
-				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
-				CURRENT_PROJECT_VERSION = 1;
-				DEFINES_MODULE = YES;
-				DYLIB_COMPATIBILITY_VERSION = 1;
-				DYLIB_CURRENT_VERSION = 1;
-				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				GCC_PREFIX_HEADER = "Target Support Files/Differ/Differ-prefix.pch";
-				INFOPLIST_FILE = "Target Support Files/Differ/Differ-Info.plist";
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@loader_path/Frameworks",
-				);
-				MODULEMAP_FILE = "Target Support Files/Differ/Differ.modulemap";
-				PRODUCT_MODULE_NAME = Differ;
-				PRODUCT_NAME = Differ;
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VERSIONING_SYSTEM = "apple-generic";
-				VERSION_INFO_PREFIX = "";
-			};
-			name = Debug;
-		};
-		609D9DA50C988A19710F1E76D9FC9B40 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = D92A0FCE7C7767DBCE7A7ABE1CFAFDEB /* Dwifft.xcconfig */;
-			buildSettings = {
-				CODE_SIGN_IDENTITY = "";
-				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
-				CURRENT_PROJECT_VERSION = 1;
-				DEFINES_MODULE = YES;
-				DYLIB_COMPATIBILITY_VERSION = 1;
-				DYLIB_CURRENT_VERSION = 1;
-				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GCC_PREFIX_HEADER = "Target Support Files/Dwifft/Dwifft-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = "Target Support Files/Dwifft/Dwifft-Info.plist";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -784,6 +663,83 @@
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 4.2;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		6ED3994A4C5ED6D35C58D6AB64C05F4B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7A0E38778363E74BE0DF40BC8D5569EC /* Pods-TetrisDiffingCompetition.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-TetrisDiffingCompetition/Pods-TetrisDiffingCompetition-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-TetrisDiffingCompetition/Pods-TetrisDiffingCompetition.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		7A6B6D3F904FB652770B265BD83BBFC0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 44C53AF3A6DA1A448D7D0DF0E2E8BF2F /* Dwifft.debug.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/Dwifft/Dwifft-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/Dwifft/Dwifft-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/Dwifft/Dwifft.modulemap";
+				PRODUCT_MODULE_NAME = Dwifft;
+				PRODUCT_NAME = Dwifft;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
 				SWIFT_VERSION = 4.2;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				VERSIONING_SYSTEM = "apple-generic";
@@ -791,48 +747,12 @@
 			};
 			name = Debug;
 		};
-		78168DCC9D2D49A4B3828FA946940C9E /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 02AA91A3DFAF4DE916567405D08F7FFD /* DifferenceKit.xcconfig */;
-			buildSettings = {
-				CODE_SIGN_IDENTITY = "";
-				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
-				CURRENT_PROJECT_VERSION = 1;
-				DEFINES_MODULE = YES;
-				DYLIB_COMPATIBILITY_VERSION = 1;
-				DYLIB_CURRENT_VERSION = 1;
-				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				GCC_PREFIX_HEADER = "Target Support Files/DifferenceKit/DifferenceKit-prefix.pch";
-				INFOPLIST_FILE = "Target Support Files/DifferenceKit/DifferenceKit-Info.plist";
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@loader_path/Frameworks",
-				);
-				MODULEMAP_FILE = "Target Support Files/DifferenceKit/DifferenceKit.modulemap";
-				PRODUCT_MODULE_NAME = DifferenceKit;
-				PRODUCT_NAME = DifferenceKit;
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VERSIONING_SYSTEM = "apple-generic";
-				VERSION_INFO_PREFIX = "";
-			};
-			name = Debug;
-		};
-		797BA1ACA906CC8AFB84F17835066D1B /* Release */ = {
+		8CF52DED674043832804E15E310962E0 /* Release */ = {
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = 567939C48161C98F03E854E4969B42CD /* Pods-TetrisDiffingCompetition.release.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
 				CLANG_ENABLE_OBJC_WEAK = NO;
-				CODE_SIGN_IDENTITY = "";
 				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
 				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
@@ -841,9 +761,10 @@
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				INFOPLIST_FILE = "Target Support Files/Pods-TetrisDiffingCompetition/Pods-TetrisDiffingCompetition-Info.plist";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -865,82 +786,11 @@
 			};
 			name = Release;
 		};
-		7A33F8B74AAF967607DE3C15F200D92E /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 02AA91A3DFAF4DE916567405D08F7FFD /* DifferenceKit.xcconfig */;
-			buildSettings = {
-				CODE_SIGN_IDENTITY = "";
-				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
-				CURRENT_PROJECT_VERSION = 1;
-				DEFINES_MODULE = YES;
-				DYLIB_COMPATIBILITY_VERSION = 1;
-				DYLIB_CURRENT_VERSION = 1;
-				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				GCC_PREFIX_HEADER = "Target Support Files/DifferenceKit/DifferenceKit-prefix.pch";
-				INFOPLIST_FILE = "Target Support Files/DifferenceKit/DifferenceKit-Info.plist";
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@loader_path/Frameworks",
-				);
-				MODULEMAP_FILE = "Target Support Files/DifferenceKit/DifferenceKit.modulemap";
-				PRODUCT_MODULE_NAME = DifferenceKit;
-				PRODUCT_NAME = DifferenceKit;
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VALIDATE_PRODUCT = YES;
-				VERSIONING_SYSTEM = "apple-generic";
-				VERSION_INFO_PREFIX = "";
-			};
-			name = Release;
-		};
-		899D2817F40DE54423D025BC0ACFE4CF /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = D92A0FCE7C7767DBCE7A7ABE1CFAFDEB /* Dwifft.xcconfig */;
-			buildSettings = {
-				CODE_SIGN_IDENTITY = "";
-				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
-				CURRENT_PROJECT_VERSION = 1;
-				DEFINES_MODULE = YES;
-				DYLIB_COMPATIBILITY_VERSION = 1;
-				DYLIB_CURRENT_VERSION = 1;
-				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				GCC_PREFIX_HEADER = "Target Support Files/Dwifft/Dwifft-prefix.pch";
-				INFOPLIST_FILE = "Target Support Files/Dwifft/Dwifft-Info.plist";
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@loader_path/Frameworks",
-				);
-				MODULEMAP_FILE = "Target Support Files/Dwifft/Dwifft.modulemap";
-				PRODUCT_MODULE_NAME = Dwifft;
-				PRODUCT_NAME = Dwifft;
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
-				SWIFT_VERSION = 4.2;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VALIDATE_PRODUCT = YES;
-				VERSIONING_SYSTEM = "apple-generic";
-				VERSION_INFO_PREFIX = "";
-			};
-			name = Release;
-		};
-		DD8F832993327D1DD8046C3CBCBD97CD /* Debug */ = {
+		90D4D09BCB6A4660E43ACBE9ECB6FE9A /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
@@ -963,6 +813,7 @@
 				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
 				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
 				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
 				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
 				CLANG_WARN_STRICT_PROTOTYPES = YES;
 				CLANG_WARN_SUSPICIOUS_MOVE = YES;
@@ -988,7 +839,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -1001,13 +852,72 @@
 			};
 			name = Debug;
 		};
-		FC3C554FDB09121C00C76CF50D3D9FD3 /* Debug */ = {
+		9553C89E183877A5CB2F3C6801BEC129 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 7A0E38778363E74BE0DF40BC8D5569EC /* Pods-TetrisDiffingCompetition.debug.xcconfig */;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				CODE_SIGN_IDENTITY = "";
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		C78E680798AC69B8F1429E2E7294C781 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 57D088A0A9D097D6FEA5011C94304924 /* Differ.release.xcconfig */;
+			buildSettings = {
 				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
 				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
@@ -1016,23 +926,138 @@
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				INFOPLIST_FILE = "Target Support Files/Pods-TetrisDiffingCompetition/Pods-TetrisDiffingCompetition-Info.plist";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/Differ/Differ-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/Differ/Differ-Info.plist";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
-				MACH_O_TYPE = staticlib;
-				MODULEMAP_FILE = "Target Support Files/Pods-TetrisDiffingCompetition/Pods-TetrisDiffingCompetition.modulemap";
-				OTHER_LDFLAGS = "";
-				OTHER_LIBTOOLFLAGS = "";
-				PODS_ROOT = "$(SRCROOT)";
-				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
-				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				MODULEMAP_FILE = "Target Support Files/Differ/Differ.modulemap";
+				PRODUCT_MODULE_NAME = Differ;
+				PRODUCT_NAME = Differ;
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		C8A3BBBA5AF1C952B4B5A15B96A218F4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5790758B687A4CBCDE245DC49877AD65 /* DifferenceKit.release.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/DifferenceKit/DifferenceKit-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/DifferenceKit/DifferenceKit-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/DifferenceKit/DifferenceKit.modulemap";
+				PRODUCT_MODULE_NAME = DifferenceKit;
+				PRODUCT_NAME = DifferenceKit;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		CD2696206E2529B39EAA20DAB8A19058 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 1D819F4891512297835FD883E1349F8D /* DifferenceKit.debug.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/DifferenceKit/DifferenceKit-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/DifferenceKit/DifferenceKit-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/DifferenceKit/DifferenceKit.modulemap";
+				PRODUCT_MODULE_NAME = DifferenceKit;
+				PRODUCT_NAME = DifferenceKit;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		EE03E593705630D7DB4ECE99051BD656 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 548193DDD9998F1D41487DBDDD7DD5EB /* Differ.debug.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/Differ/Differ-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/Differ/Differ-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/Differ/Differ.modulemap";
+				PRODUCT_MODULE_NAME = Differ;
+				PRODUCT_NAME = Differ;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				VERSIONING_SYSTEM = "apple-generic";
 				VERSION_INFO_PREFIX = "";
@@ -1045,44 +1070,44 @@
 		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				DD8F832993327D1DD8046C3CBCBD97CD /* Debug */,
-				257497152829C177993B5EC99C1D227A /* Release */,
+				90D4D09BCB6A4660E43ACBE9ECB6FE9A /* Debug */,
+				9553C89E183877A5CB2F3C6801BEC129 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		487DA00BBCA7B6915A312D8B580A5FDA /* Build configuration list for PBXNativeTarget "Differ" */ = {
+		5E79F1B3ECA78D4E08100E0E10691065 /* Build configuration list for PBXNativeTarget "Dwifft" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				541C887690F1912D42203DB5C2F64C90 /* Debug */,
-				32A9D0A5E7BE4122DAF54833AD4CBCE4 /* Release */,
+				7A6B6D3F904FB652770B265BD83BBFC0 /* Debug */,
+				37A241EA72932480060F6F439509C4C2 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		4964428F37A0747A03B56AB736AA678D /* Build configuration list for PBXNativeTarget "DifferenceKit" */ = {
+		62896916CC92417CBC4AA6B77654BFD3 /* Build configuration list for PBXNativeTarget "Pods-TetrisDiffingCompetition" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				78168DCC9D2D49A4B3828FA946940C9E /* Debug */,
-				7A33F8B74AAF967607DE3C15F200D92E /* Release */,
+				6ED3994A4C5ED6D35C58D6AB64C05F4B /* Debug */,
+				8CF52DED674043832804E15E310962E0 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		67375D2293447FAF29DF2E5022FF51F7 /* Build configuration list for PBXNativeTarget "Dwifft" */ = {
+		BB42A786B28E307428E776D27E0E7F66 /* Build configuration list for PBXNativeTarget "Differ" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				609D9DA50C988A19710F1E76D9FC9B40 /* Debug */,
-				899D2817F40DE54423D025BC0ACFE4CF /* Release */,
+				EE03E593705630D7DB4ECE99051BD656 /* Debug */,
+				C78E680798AC69B8F1429E2E7294C781 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		B8B93E9B89D83FF40BC6B1F950010475 /* Build configuration list for PBXNativeTarget "Pods-TetrisDiffingCompetition" */ = {
+		E87BED1E88A2EBF4C18A771A2403E2AD /* Build configuration list for PBXNativeTarget "DifferenceKit" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				FC3C554FDB09121C00C76CF50D3D9FD3 /* Debug */,
-				797BA1ACA906CC8AFB84F17835066D1B /* Release */,
+				CD2696206E2529B39EAA20DAB8A19058 /* Debug */,
+				C8A3BBBA5AF1C952B4B5A15B96A218F4 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
