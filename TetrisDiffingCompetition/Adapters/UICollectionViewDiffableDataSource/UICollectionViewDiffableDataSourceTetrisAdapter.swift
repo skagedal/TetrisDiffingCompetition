@@ -37,7 +37,7 @@ class UICollectionViewDiffableDataSourceTetrisAdapter: TetrisAdapter {
 @available(iOS 13.0, *)
 private extension TetrisBoard {
     var snapshot: NSDiffableDataSourceSnapshot<TetrisRow, TetrisBlock> {
-        let snapshot = NSDiffableDataSourceSnapshot<TetrisRow, TetrisBlock>()
+        var snapshot = NSDiffableDataSourceSnapshot<TetrisRow, TetrisBlock>()
         for row in rows {
             snapshot.appendSections([row])
             snapshot.appendItems(row.blocks, toSection: row)
